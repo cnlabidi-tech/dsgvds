@@ -1,0 +1,5 @@
+# Target board: ESP32-S3
+CONFIG_IDF_TARGET="esp32s3"
+# 1 ms RTOS tick -> lower scheduling jitter
+CONFIG_FREERTOS_HZ=1000
+CONFIG_ESP_TIMER_TASK_STACK_SIZE=4096
